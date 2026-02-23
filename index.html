@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Wabi | Japandi Architecture</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cursor" id="custom-cursor"></div>
+
+    <header class="top-nav">
+        <div class="logo">STUDIO WABI</div>
+        
+        <nav class="nav-links">
+            <a href="#hero-section" class="interactive">Home</a>
+            <a href="#philosophy-section" class="interactive">Philosophy</a>
+            <a href="#showroom-section" class="interactive">Collection</a>
+            <a href="#lookbook-section" class="interactive">Spaces</a>
+        </nav>
+
+        <div class="cart-container interactive">
+            Blueprint: [<span id="cart-count">0</span>]
+        </div>
+    </header>
+
+    <section class="hero" id="hero-section">
+        <div class="hero-text">
+            <h1>Form. Function.<br>Serenity.</h1>
+            <p>Curated minimalist elements for the modern sanctuary.</p>
+        </div>
+        <div class="hero-image-container">
+            <img src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?q=80&w=1000&auto=format&fit=crop" alt="Modernist Chair" class="hero-image" id="hero-img">
+        </div>
+    </section>
+
+    <section class="philosophy" id="philosophy-section">
+        <div class="philosophy-grid">
+            <div class="philosophy-content">
+                <span class="section-subtitle">Our Ethos</span>
+                <h2>The intersection of Wabi-Sabi and Scandinavian Functionalism.</h2>
+                <p>We believe in the beauty of raw textures, the necessity of negative space, and the structural integrity of thoughtful design. Every piece in our studio is selected not just to fill a room, but to elevate the spatial awareness of your environment. We strip away the non-essential so you can focus on what remains.</p>
+                <a href="#showroom-section" class="explore-link interactive">Explore the Elements ➝</a>
+            </div>
+            <div class="philosophy-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1000&auto=format&fit=crop" alt="Minimalist Interior Detail" class="parallax-img">
+            </div>
+        </div>
+    </section>
+
+    <section class="showroom" id="showroom-section">
+        <div class="section-header">
+            <h2>The Archives</h2>
+            <p class="section-subtitle">Select individual pieces to build your vision.</p>
+        </div>
+        <div class="controls">
+            <button class="filter-btn active interactive" data-filter="all">All</button>
+            <button class="filter-btn interactive" data-filter="seating">Seating</button>
+            <button class="filter-btn interactive" data-filter="lighting">Lighting</button>
+            <button class="filter-btn interactive" data-filter="decor">Decor</button>
+        </div>
+        <div class="grid" id="showroom-grid">
+            </div>
+    </section>
+
+    <section class="lookbook" id="lookbook-section">
+        <div class="section-header center-align">
+            <h2>Curated Spaces</h2>
+            <p>Concepts realized. See how individual elements synthesize.</p>
+        </div>
+        <div class="lookbook-grid">
+            <div class="lookbook-item interactive">
+                <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=800&auto=format&fit=crop" alt="The Kyoto Loft">
+                <div class="lookbook-overlay">
+                    <h3>The Kyoto Loft</h3>
+                    <span>View Blueprint</span>
+                </div>
+            </div>
+            <div class="lookbook-item interactive">
+                <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=800&auto=format&fit=crop" alt="Oslo Minimal">
+                <div class="lookbook-overlay">
+                    <h3>Oslo Minimal</h3>
+                    <span>View Blueprint</span>
+                </div>
+            </div>
+            <div class="lookbook-item interactive">
+                <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=800&auto=format&fit=crop" alt="Earth & Clay Studio">
+                <div class="lookbook-overlay">
+                    <h3>Earth & Clay Studio</h3>
+                    <span>View Blueprint</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h2>STUDIO WABI</h2>
+                <p>Curating silence through design.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="#hero-section" class="interactive">Home</a></li>
+                    <li><a href="#philosophy-section" class="interactive">Philosophy</a></li>
+                    <li><a href="#showroom-section" class="interactive">Collection</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#" class="interactive">Shipping & Returns</a></li>
+                    <li><a href="#" class="interactive">Care Guide</a></li>
+                    <li><a href="#" class="interactive">Terms of Service</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-newsletter">
+                <h4>Join the Blueprint</h4>
+                <p>Receive curatorial insights and early access to new collections.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Email Address" class="interactive" required>
+                    <button type="submit" class="interactive">→</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Studio Wabi. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" class="interactive">Instagram</a>
+                <a href="#" class="interactive">Pinterest</a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="item-modal">
+        <div class="modal-content">
+            <button class="close-btn interactive" id="close-modal">✕</button>
+            <div class="modal-grid">
+                <div class="modal-image-wrapper">
+                    <img src="" alt="" id="modal-img">
+                </div>
+                <div class="modal-details">
+                    <span class="modal-category" id="modal-cat"></span>
+                    <h2 id="modal-title"></h2>
+                    <p class="modal-desc">Engineered with structural integrity and minimalist philosophy. This piece redefines spatial awareness in your environment.</p>
+                    <div class="modal-footer">
+                        <span class="price" id="modal-price"></span>
+                        <button class="add-to-cart interactive" id="add-to-blueprint">Add to Blueprint</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="exit-modal">
+        <div class="modal-content exit-content">
+            <button class="close-btn interactive" id="close-exit-modal">✕</button>
+            <h2>Hold Your Vision</h2>
+            <p>Don't leave your space unfinished. Secure your design elements before you depart.</p>
+            <button class="add-to-cart interactive" id="return-to-studio">Return to Studio</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
